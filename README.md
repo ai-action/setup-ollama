@@ -58,12 +58,12 @@ See [action.yml](action.yml).
 
 ### `version`
 
-**Optional**: The CLI [version](https://github.com/ollama/ollama/releases). Defaults to [`0.40.23`](https://github.com/ollama/ollama/releases/tag/v0.40.23):
+**Optional**: The CLI [version](https://github.com/ollama/ollama/releases). Defaults to [`0.40.24`](https://github.com/ollama/ollama/releases/tag/v0.40.24):
 
 ```yaml
 - uses: ai-action/setup-ollama@v2
   with:
-    version: 0.40.23
+    version: 0.40.24
 ```
 
 ### `name`
