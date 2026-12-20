@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.27](https://github.com/ai-action/setup-ollama/compare/v2.1.26...v2.1.27) (2026-12-20)
+
+
+### Build System
+
+* **deps:** bump ollama from 0.40.24 to 0.40.25 ([#822](https://github.com/ai-action/setup-ollama/issues/822)) ([c47915d](https://github.com/ai-action/setup-ollama/commit/c47915dd271cc35d4c95e95c025d8f454642cb60))
+
 ## [2.1.26](https://github.com/ai-action/setup-ollama/compare/v2.1.25...v2.1.26) (2026-12-19)
 
 
