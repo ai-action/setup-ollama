@@ -83,11 +83,11 @@ jobs:
 
       - name: Pull model
         shell: bash
-        run: ollama-cli pull qwen2.5:0.5b
+        run: ollama-cli pull smollm2:135m
 
       - name: Run model
         shell: bash
         run: |
-          output=$(ollama-cli run qwen2.5:0.5b 'What model are you?')
+          output=$(ollama-cli run smollm2:135m 'What model are you?')
           printf '%s\n' "$output"
           test -n "$output"
